@@ -2,7 +2,10 @@ body {
   margin: 0;
   background: whitesmoke;
 }
-
+@font-face {
+  font-family: 'black-poop';
+  src: url("./BlackOpsOne-Regular.ttf");
+}
 #hero-section {
   display: flex;
   flex-direction: column;
@@ -69,9 +72,19 @@ button {
     letter-spacing: 2px;
 }
 #title {
-  color: white;
+  color: black;
   margin-top: 15px;
+  font-family: 'black-poop';
+  letter-spacing: 3px;
+  font-size: 2.5em;
+  font-weight: 400;
+  text-shadow: 0 0 7px goldenrod;
+  
 }
 #mass{
     margin-bottom: 30px;;
+}
+.unit-conv-result{
+  letter-spacing: 2.2px;
+  font-size: 1.1em;
 }
